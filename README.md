@@ -2,7 +2,7 @@
 
 4th-year Software and Computer Engineering student at **EMSI (4IIR)** in Morocco. I like building small, fast tools that solve annoying everyday problems instead of installing bloated software, alongside web apps, database work, and a bit of 3D in Blender on the side.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-zeroualixxx.github.io-0067c0?style=flat-square&logo=googlechrome&logoColor=white)](https://zeroualixxx.github.io/portfolio/#hero)
+[![Portfolio](https://img.shields.io/badge/Portfolio-zerouali.me-0067c0?style=flat-square&logo=googlechrome&logoColor=white)](https://zerouali.me)
 [![GitHub](https://img.shields.io/badge/GitHub-zeroualimohamed-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zeroualimohamed)
 
 ### Featured project: [WinPare](https://github.com/zeroualimohamed/WinPare)
@@ -15,7 +15,7 @@ A single-file (~191 KB) Windows 10/11 diagnostic tool, storage explorer, and blo
 
 ### Other repos
 
-- **[portfolio](https://github.com/zeroualimohamed/portfolio)** (TypeScript) : Personal portfolio site, live at [zeroualixxx.github.io/portfolio](https://zeroualixxx.github.io/portfolio/#hero).
+- **[portfolio](https://github.com/zeroualimohamed/portfolio)** (TypeScript) : Personal portfolio site, live at [zerouali.me](https://zerouali.me).
 - **[cv](https://github.com/zeroualimohamed/cv)** (HTML/CSS) : Web version of my resume.
 
 ### What I work with
