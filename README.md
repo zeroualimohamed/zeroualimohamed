@@ -5,12 +5,12 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-zeroualixxx.github.io-0067c0?style=flat-square&logo=googlechrome&logoColor=white)](https://zeroualixxx.github.io/portfolio/#hero)
 [![GitHub](https://img.shields.io/badge/GitHub-zeroualimohamed-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zeroualimohamed)
 
-### Featured project: [SysLens](https://github.com/zeroualimohamed/SysLens)
+### Featured project: [WinPare](https://github.com/zeroualimohamed/WinPare)
 
-A single-file (~192 KB) Windows 10/11 diagnostic tool, storage explorer, and bloat uninstaller written in native C# (.NET Framework 4.8). No installer, no Electron, no registry-cleaner gimmicks. Built it when my own laptop was running slow from Power Saver throttling, background DB services, and 20 GB of forgotten caches.
+A single-file (~191 KB) Windows 10/11 diagnostic tool, storage explorer, and bloat uninstaller written in native C# (.NET Framework 4.8). No installer, no Electron, no registry-cleaner gimmicks. Built it when my own laptop was running slow from Power Saver throttling, background DB services, and 20 GB of forgotten caches.
 
-<a href="https://github.com/zeroualimohamed/SysLens">
-  <img src="https://raw.githubusercontent.com/zeroualimohamed/SysLens/main/docs/screenshots/overview-dark.png" alt="SysLens dark mode overview" width="100%" />
+<a href="https://github.com/zeroualimohamed/WinPare">
+  <img src="https://raw.githubusercontent.com/zeroualimohamed/WinPare/main/docs/screenshots/overview-dark.png" alt="WinPare dark mode overview" width="100%" />
 </a>
 
 ### Other repos
@@ -48,5 +48,5 @@ A single-file (~192 KB) Windows 10/11 diagnostic tool, storage explorer, and blo
 ### Currently focusing on
 
 - Finishing 4th year at EMSI (systems, NoSQL/Oracle databases, mobile & full-stack dev).
-- Improving [SysLens](https://github.com/zeroualimohamed/SysLens) (faster storage scanning, cleaner UI, native Windows tooling).
+- Improving [WinPare](https://github.com/zeroualimohamed/WinPare) (faster storage scanning, cleaner UI, native Windows tooling).
 - Open to software engineering internships (PFA / PFE) and interesting open-source tools.
