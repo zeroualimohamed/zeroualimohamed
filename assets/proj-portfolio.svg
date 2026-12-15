@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 124" width="412" height="124" role="img" aria-label="portfolio project card">
+  <rect x="0.5" y="0.5" width="411" height="123" rx="10" fill="#111722" stroke="#222c3c" />
+  <rect x="16" y="16" width="92" height="92" rx="8" fill="#14233b" stroke="#1e3559" />
+  <g shape-rendering="crispEdges">
+    <rect x="44" y="26" width="9" height="9" fill="#3b82f6" />
+    <rect x="53" y="26" width="9" height="9" fill="#3b82f6" />
+    <rect x="62" y="26" width="9" height="9" fill="#3b82f6" />
+    <rect x="71" y="26" width="9" height="9" fill="#3b82f6" />
+    <rect x="35" y="35" width="9" height="9" fill="#3b82f6" />
+    <rect x="44" y="35" width="9" height="9" fill="#60a5fa" />
+    <rect x="71" y="35" width="9" height="9" fill="#60a5fa" />
+    <rect x="80" y="35" width="9" height="9" fill="#3b82f6" />
+    <rect x="26" y="44" width="9" height="9" fill="#3b82f6" />
+    <rect x="44" y="44" width="9" height="9" fill="#3b82f6" />
+    <rect x="53" y="44" width="9" height="9" fill="#3b82f6" />
+    <rect x="62" y="44" width="9" height="9" fill="#3b82f6" />
+    <rect x="71" y="44" width="9" height="9" fill="#3b82f6" />
+    <rect x="89" y="44" width="9" height="9" fill="#3b82f6" />
+    <rect x="26" y="53" width="9" height="9" fill="#3b82f6" />
+    <rect x="35" y="53" width="9" height="9" fill="#3b82f6" />
+    <rect x="53" y="53" width="9" height="9" fill="#60a5fa" />
+    <rect x="62" y="53" width="9" height="9" fill="#60a5fa" />
+    <rect x="80" y="53" width="9" height="9" fill="#3b82f6" />
+    <rect x="89" y="53" width="9" height="9" fill="#3b82f6" />
+    <rect x="26" y="62" width="9" height="9" fill="#3b82f6" />
+    <rect x="35" y="62" width="9" height="9" fill="#3b82f6" />
+    <rect x="53" y="62" width="9" height="9" fill="#60a5fa" />
+    <rect x="62" y="62" width="9" height="9" fill="#60a5fa" />
+    <rect x="80" y="62" width="9" height="9" fill="#3b82f6" />
+    <rect x="89" y="62" width="9" height="9" fill="#3b82f6" />
+    <rect x="26" y="71" width="9" height="9" fill="#3b82f6" />
+    <rect x="44" y="71" width="9" height="9" fill="#3b82f6" />
+    <rect x="53" y="71" width="9" height="9" fill="#3b82f6" />
+    <rect x="62" y="71" width="9" height="9" fill="#3b82f6" />
+    <rect x="71" y="71" width="9" height="9" fill="#3b82f6" />
+    <rect x="89" y="71" width="9" height="9" fill="#3b82f6" />
+    <rect x="35" y="80" width="9" height="9" fill="#3b82f6" />
+    <rect x="44" y="80" width="9" height="9" fill="#60a5fa" />
+    <rect x="71" y="80" width="9" height="9" fill="#60a5fa" />
+    <rect x="80" y="80" width="9" height="9" fill="#3b82f6" />
+    <rect x="44" y="89" width="9" height="9" fill="#3b82f6" />
+    <rect x="53" y="89" width="9" height="9" fill="#3b82f6" />
+    <rect x="62" y="89" width="9" height="9" fill="#3b82f6" />
+    <rect x="71" y="89" width="9" height="9" fill="#3b82f6" />
+  </g>
+
+  <text x="124" y="34" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="15.5" font-weight="700" fill="#f0f6fc">portfolio</text>
+  <text x="124" y="56" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" fill="#9aa7bc">Personal developer portfolio website,</text>
+  <text x="124" y="73" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" fill="#9aa7bc">live at zerouali.me.</text>
+
+  <!-- Star count + language pill -->
+  <text x="124" y="103" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace' font-size="12.5" font-weight="700" fill="#52d17a">* 1</text>
+  <rect x="292" y="90" width="24" height="16" rx="3" fill="#3178c6" />
+  <text x="304" y="102" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace' font-size="9.5" font-weight="800" fill="#ffffff">TS</text>
+  <text x="322" y="102" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" fill="#c9d3e3">TypeScript</text>
+</svg>
