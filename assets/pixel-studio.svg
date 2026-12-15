@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-label="zrwlx Pixel Studio animated header">
+  <defs>
+    <clipPath id="studioClip">
+      <rect width="840" height="340" rx="12" />
+    </clipPath>
+    <pattern id="wallStripes" width="40" height="340" patternUnits="userSpaceOnUse">
+      <rect width="20" height="340" fill="#171f31" />
+      <rect x="20" width="20" height="340" fill="#1b2438" />
+    </pattern>
+  </defs>
+
+  <style>
+    .star-a { animation: twinkle 2.6s steps(2, end) infinite; }
+    .star-b { animation: twinkle 3.4s steps(2, end) infinite 1.1s; }
+    .star-c { animation: twinkle 4.0s steps(2, end) infinite 2.0s; }
+    .lamp-cone { animation: lampGlow 4.5s ease-in-out infinite; }
+    .cursor { animation: blink 1.05s steps(1, end) infinite; }
+    .steam-1 { animation: steamRise 2.4s steps(4, end) infinite; }
+    .steam-2 { animation: steamRise 2.4s steps(4, end) infinite 0.8s; }
+    .steam-3 { animation: steamRise 2.4s steps(4, end) infinite 1.6s; }
+    .clock-hand { transform-origin: 708px 74px; animation: clockSpin 24s linear infinite; }
+    .zzz-1 { animation: floatZ 3.0s steps(5, end) infinite; }
+    .zzz-2 { animation: floatZ 3.0s steps(5, end) infinite 1.0s; }
+    .zzz-3 { animation: floatZ 3.0s steps(5, end) infinite 2.0s; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.28; }
+      50% { opacity: 1; }
+    }
+    @keyframes lampGlow {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.22; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes steamRise {
+      0% { transform: translateY(0px); opacity: 0.75; }
+      70% { opacity: 0.35; }
+      100% { transform: translateY(-16px); opacity: 0; }
+    }
+    @keyframes clockSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes floatZ {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      25% { opacity: 0.95; }
+      80% { opacity: 0.65; }
+      100% { transform: translate(6px, -22px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#studioClip)">
+    <!-- Backdrop: Striped Midnight Wall & Wood Floor -->
+    <rect width="840" height="296" fill="url(#wallStripes)" />
+    <rect y="286" width="840" height="4" fill="#101522" />
+    <rect y="290" width="840" height="6" fill="#2a1c13" />
+    <rect y="296" width="840" height="44" fill="#3c271b" />
+    <g shape-rendering="crispEdges" opacity="0.55">
+      <rect y="308" width="840" height="2" fill="#281910" />
+      <rect y="322" width="840" height="2" fill="#281910" />
+      <rect x="140" y="296" width="2" height="12" fill="#281910" />
+      <rect x="460" y="296" width="2" height="12" fill="#281910" />
+      <rect x="280" y="310" width="2" height="12" fill="#281910" />
+      <rect x="640" y="310" width="2" height="12" fill="#281910" />
+      <rect x="190" y="324" width="2" height="16" fill="#281910" />
+      <rect x="530" y="324" width="2" height="16" fill="#281910" />
+    </g>
+
+    <!-- Left Night Window -->
+    <g shape-rendering="crispEdges">
+      <rect x="42" y="38" width="192" height="150" fill="#0c111d" />
+      <rect x="48" y="44" width="180" height="138" fill="#0d1830" />
+      <!-- Subtle depth rectangles in panes -->
+      <rect x="52" y="48" width="82" height="60" fill="#112040" />
+      <rect x="142" y="48" width="82" height="60" fill="#112040" />
+      <rect x="52" y="116" width="82" height="60" fill="#0f1c38" />
+      <rect x="142" y="116" width="82" height="60" fill="#0f1c38" />
+      <!-- Muntin frame crossbars -->
+      <rect x="134" y="44" width="8" height="138" fill="#0c111d" />
+      <rect x="48" y="108" width="180" height="8" fill="#0c111d" />
+      <!-- Pixel Crescent Moon (top-right pane) -->
+      <g fill="#f7e8b2">
+        <rect x="176" y="60" width="6" height="22" />
+        <rect x="182" y="76" width="14" height="6" />
+        <rect x="174" y="56" width="4" height="4" opacity="0.6" />
+      </g>
+      <!-- Twinkling Pixel Stars -->
+      <rect class="star-a" x="70" y="66" width="4" height="4" fill="#d8e6ff" />
+      <rect class="star-b" x="114" y="88" width="3" height="3" fill="#f7e8b2" />
+      <rect class="star-c" x="92" y="138" width="4" height="4" fill="#d8e6ff" />
+      <rect class="star-a" x="164" y="152" width="3" height="3" fill="#f7e8b2" />
+      <rect class="star-b" x="204" y="132" width="3" height="3" fill="#d8e6ff" />
+      <rect class="star-c" x="156" y="62" width="3" height="3" fill="#d8e6ff" />
+      <!-- Window Sill -->
+      <rect x="36" y="184" width="204" height="10" fill="#6d462c" />
+      <rect x="36" y="184" width="204" height="3" fill="#875839" />
+    </g>
+
+    <!-- Potted Pixel Plant -->
+    <g shape-rendering="crispEdges">
+      <rect x="200" y="214" width="4" height="38" fill="#3a853c" />
+      <rect x="184" y="220" width="16" height="6" fill="#54b657" />
+      <rect x="180" y="216" width="12" height="4" fill="#69cc6c" />
+      <rect x="204" y="228" width="16" height="6" fill="#469e4a" />
+      <rect x="208" y="224" width="10" height="4" fill="#5bbd5c" />
+      <rect x="186" y="236" width="14" height="6" fill="#469e4a" />
+      <rect x="198" y="206" width="8" height="8" fill="#5bbd5c" />
+      <!-- Terracotta Pot -->
+      <rect x="182" y="248" width="40" height="7" fill="#c9693f" />
+      <rect x="186" y="255" width="32" height="41" fill="#ab5531" />
+      <rect x="210" y="255" width="8" height="41" fill="#8d4324" />
+      <rect x="182" y="248" width="40" height="2" fill="#de7d52" />
+    </g>
+
+    <!-- Framed Nameplate on Wall -->
+    <g shape-rendering="crispEdges">
+      <rect x="312" y="30" width="256" height="52" fill="#0c111d" />
+      <rect x="316" y="34" width="248" height="44" fill="#5c3b23" />
+      <rect x="320" y="38" width="240" height="36" fill="#f7f3e9" />
+    </g>
+    <text class="mono" x="440" y="57" text-anchor="middle" font-size="20" font-weight="900" letter-spacing="5" fill="#172026">Z R W L X</text>
+    <text class="mono" x="440" y="69" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="1.2" fill="#566269">MOHAMED ZEROUALI · EMSI 4IIR</text>
+
+    <!-- Desk Lamp Light Cone -->
+    <polygon class="lamp-cone" points="292,154 252,226 336,226" fill="#f7dc7a" />
+
+    <!-- Studio Chair Under Desk -->
+    <g shape-rendering="crispEdges">
+      <rect x="424" y="238" width="16" height="34" fill="#1a2232" />
+      <rect x="404" y="272" width="56" height="6" fill="#273247" />
+      <rect x="400" y="278" width="8" height="8" fill="#121824" />
+      <rect x="456" y="278" width="8" height="8" fill="#121824" />
+      <rect x="428" y="278" width="8" height="8" fill="#121824" />
+    </g>
+
+    <!-- Wooden Desk -->
+    <g shape-rendering="crispEdges">
+      <!-- Desk Legs -->
+      <rect x="272" y="238" width="12" height="58" fill="#573720" />
+      <rect x="578" y="238" width="12" height="58" fill="#573720" />
+      <rect x="272" y="238" width="12" height="6" fill="#412817" />
+      <rect x="578" y="238" width="12" height="6" fill="#412817" />
+      <!-- Desk Top -->
+      <rect x="254" y="226" width="354" height="12" fill="#70482b" />
+      <rect x="254" y="226" width="354" height="3" fill="#8b5a38" />
+    </g>
+
+    <!-- Desk Lamp -->
+    <g shape-rendering="crispEdges">
+      <rect x="290" y="156" width="5" height="64" fill="#2a3548" />
+      <rect x="278" y="218" width="29" height="8" fill="#1c2433" />
+      <rect x="282" y="126" width="21" height="6" fill="#e8be4a" />
+      <rect x="278" y="132" width="29" height="10" fill="#deb03b" />
+      <rect x="274" y="142" width="37" height="14" fill="#d1a02c" />
+      <rect x="282" y="126" width="21" height="3" fill="#f7d877" />
+    </g>
+
+    <!-- Wide Monitor -->
+    <g shape-rendering="crispEdges">
+      <rect x="440" y="214" width="18" height="10" fill="#1c2433" />
+      <rect x="418" y="222" width="62" height="4" fill="#2c374b" />
+      <rect x="330" y="102" width="238" height="114" fill="#273142" />
+      <rect x="336" y="108" width="226" height="98" fill="#0d1726" />
+      <rect x="554" y="209" width="6" height="3" fill="#4ade80" />
+    </g>
+
+    <!-- Terminal Content Inside Monitor -->
+    <text class="mono" x="344" y="124" font-size="9.5" fill="#63c4d8">$ whoami</text>
+    <text class="mono" x="344" y="136" font-size="9.5" fill="#edf3f2">zrwlx · Mohamed Zerouali (4IIR)</text>
+    <text class="mono" x="344" y="152" font-size="9.5" fill="#63c4d8">$ git log --oneline -n 3</text>
+    <text class="mono" x="344" y="164" font-size="9.2" fill="#8ee085">dc4278f WinPare v2.6.0 · Updates</text>
+    <text class="mono" x="344" y="176" font-size="9.2" fill="#8ee085">5fa38c0 WinPare v2.5.0 · Worker</text>
+    <text class="mono" x="344" y="188" font-size="9.2" fill="#8ee085">734beff WinPare v2.4.0 · WinPare</text>
+    <text class="mono" x="344" y="200" font-size="9.5" fill="#63c4d8">$</text>
+    <rect class="cursor" x="354" y="192" width="6" height="9" fill="#4ade80" shape-rendering="crispEdges" />
+
+    <!-- Steaming Coffee Mug -->
+    <g shape-rendering="crispEdges">
+      <rect x="576" y="206" width="18" height="20" fill="#ede7da" />
+      <rect x="594" y="210" width="5" height="12" fill="#d4ccbc" />
+      <rect x="594" y="213" width="2" height="6" fill="#1b2438" />
+      <rect x="578" y="206" width="14" height="3" fill="#593a27" />
+      <rect class="steam-1" x="580" y="198" width="4" height="4" fill="#cad6e8" />
+      <rect class="steam-2" x="586" y="196" width="4" height="4" fill="#cad6e8" />
+      <rect class="steam-3" x="582" y="194" width="3" height="3" fill="#cad6e8" />
+    </g>
+
+    <!-- Right Wall Clock -->
+    <circle cx="708" cy="74" r="26" fill="#0c111d" />
+    <circle cx="708" cy="74" r="22" fill="#f7f3e9" />
+    <g shape-rendering="crispEdges" fill="#172026">
+      <rect x="707" y="54" width="2" height="5" />
+      <rect x="707" y="89" width="2" height="5" />
+      <rect x="688" y="73" width="5" height="2" />
+      <rect x="723" y="73" width="5" height="2" />
+      <!-- Hour hand -->
+      <rect x="707" y="63" width="2" height="12" transform="rotate(35 708 74)" />
+    </g>
+    <!-- Animated Minute Hand -->
+    <rect class="clock-hand" x="707" y="57" width="2" height="17" fill="#ad3e2a" />
+    <circle cx="708" cy="74" r="2.5" fill="#172026" />
+
+    <!-- Right Bookshelves -->
+    <g shape-rendering="crispEdges">
+      <!-- Top Shelf -->
+      <rect x="654" y="156" width="150" height="8" fill="#6d462c" />
+      <rect x="654" y="156" width="150" height="2" fill="#875839" />
+      <!-- Books on Top Shelf -->
+      <rect x="664" y="122" width="14" height="34" fill="#2d6cb5" />
+      <rect x="680" y="128" width="12" height="28" fill="#e6be44" />
+      <rect x="694" y="124" width="14" height="32" fill="#46a35a" />
+      <rect x="710" y="130" width="12" height="26" fill="#056b84" />
+      <rect x="724" y="120" width="15" height="36" fill="#ad3e2a" />
+      <rect x="742" y="128" width="12" height="28" fill="#815ca8" transform="rotate(-10 748 156)" />
+
+      <!-- Bottom Shelf -->
+      <rect x="654" y="216" width="150" height="8" fill="#6d462c" />
+      <rect x="654" y="216" width="150" height="2" fill="#875839" />
+      <!-- Items on Bottom Shelf -->
+      <rect x="668" y="190" width="12" height="26" fill="#e07a3f" />
+      <rect x="682" y="184" width="14" height="32" fill="#3a89c9" />
+      <rect x="698" y="192" width="11" height="24" fill="#e6be44" />
+      <!-- Mini Shelf Succulent -->
+      <rect x="768" y="200" width="18" height="16" fill="#056b84" />
+      <rect x="771" y="190" width="12" height="10" fill="#54b657" />
+      <rect x="774" y="186" width="6" height="4" fill="#69cc6c" />
+    </g>
+
+    <!-- Sleeping Orange Pixel Cat on Floor -->
+    <g shape-rendering="crispEdges">
+      <!-- Body -->
+      <rect x="680" y="286" width="58" height="22" fill="#d98a3c" />
+      <rect x="686" y="282" width="46" height="6" fill="#e69e50" />
+      <!-- Stripes -->
+      <rect x="698" y="282" width="5" height="12" fill="#a85e1f" />
+      <rect x="710" y="282" width="5" height="12" fill="#a85e1f" />
+      <rect x="722" y="282" width="5" height="10" fill="#a85e1f" />
+      <!-- Head & Ears -->
+      <rect x="666" y="284" width="22" height="22" fill="#e69e50" />
+      <rect x="668" y="278" width="6" height="6" fill="#c27229" />
+      <rect x="680" y="278" width="6" height="6" fill="#c27229" />
+      <!-- Closed Eyes & Nose -->
+      <rect x="669" y="294" width="5" height="2" fill="#3d2210" />
+      <rect x="678" y="294" width="5" height="2" fill="#3d2210" />
+      <rect x="674" y="298" width="3" height="2" fill="#ad3e2a" />
+      <!-- Curled Tail -->
+      <rect x="738" y="298" width="22" height="8" fill="#c27229" />
+      <rect x="754" y="290" width="8" height="10" fill="#d98a3c" />
+    </g>
+
+    <!-- Animated Floating Zzz -->
+    <text class="mono zzz-1" x="684" y="272" font-size="11" font-weight="700" fill="#9fb2d4">Z</text>
+    <text class="mono zzz-2" x="694" y="266" font-size="9" font-weight="700" fill="#9fb2d4">z</text>
+    <text class="mono zzz-3" x="702" y="260" font-size="8" font-weight="700" fill="#9fb2d4">z</text>
+  </g>
+</svg>

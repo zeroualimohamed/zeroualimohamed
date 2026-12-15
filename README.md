@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://zerouali.me">
+    <img src="./assets/pixel-studio.svg" alt="zrwlx Pixel Studio" width="100%" />
+  </a>
+</p>
+
 ### Hey, I'm Mohamed Zerouali (zrwlx)
 
 4th-year Software and Computer Engineering student at **EMSI (4IIR)** in Morocco. I like building small, fast tools that solve annoying everyday problems instead of installing bloated software, alongside web apps, database work, and a bit of 3D in Blender on the side.
@@ -7,7 +13,7 @@
 
 ### Featured project: [WinPare](https://github.com/zeroualimohamed/WinPare)
 
-A single-file (~191 KB) Windows 10/11 diagnostic tool, storage explorer, and bloat uninstaller written in native C# (.NET Framework 4.8). No installer, no Electron, no registry-cleaner gimmicks. Built it when my own laptop was running slow from Power Saver throttling, background DB services, and 20 GB of forgotten caches.
+A single-file (~198 KB) Windows 10/11 diagnostic tool, storage explorer, and bloat uninstaller written in native C# (.NET Framework 4.8). No installer, no Electron, no registry-cleaner gimmicks. Built it when my own laptop was running slow from Power Saver throttling, background DB services, and 20 GB of forgotten caches.
 
 <a href="https://github.com/zeroualimohamed/WinPare">
   <img src="https://raw.githubusercontent.com/zeroualimohamed/WinPare/main/docs/screenshots/overview-dark.png" alt="WinPare dark mode overview" width="100%" />
